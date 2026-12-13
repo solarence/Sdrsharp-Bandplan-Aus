@@ -15,20 +15,24 @@
   <RangeEntry minFrequency="126000" maxFrequency="129000" color="8000FFFF" mode="RAW" step="100">Pulsed Radionavigation Aids</RangeEntry>
   <RangeEntry minFrequency="129000" maxFrequency="130000" color="000D800D" mode="USB" step="100">Utility and Ship Telecom</RangeEntry>
   <RangeEntry minFrequency="130000" maxFrequency="135700" color="80008080" mode="USB" step="100">Coast Stations and Radionavigation</RangeEntry>
-  <RangeEntry minFrequency="135700" maxFrequency="137800" color="00B8828C" mode="CW" step="100">Amateur Radio (2200m Band, CW Only)</RangeEntry>
+  <RangeEntry minFrequency="135700" maxFrequency="137400" color="00B8828C" mode="CW" step="100">Amateur Radio (2200m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="137400" maxFrequency="137600" color="00B8828C" mode="USB" step="100">Amateur Radio (2200m Band, Data)</RangeEntry>
+  <RangeEntry minFrequency="137600" maxFrequency="137800" color="00B8828C" mode="CW" step="100">Amateur Radio (2200m Band, CW)</RangeEntry>
   <RangeEntry minFrequency="137800" maxFrequency="148500" color="80008080" mode="USB" step="100">Maritime Coast Station Communications</RangeEntry>
-  <RangeEntry minFrequency="148500" maxFrequency="160000" color="80FF0000" mode="AM" step="100">Longwave AM Broadcast</RangeEntry>
+  <RangeEntry minFrequency="148500" maxFrequency="160000" color="80008080" mode="USB" step="100">Fixed and Maritime Mobile Services</RangeEntry>
   <RangeEntry minFrequency="160000" maxFrequency="190000" color="00919104" mode="USB" step="100">Defense and Fixed Services</RangeEntry>
   <RangeEntry minFrequency="190000" maxFrequency="200000" color="005D8FA3" mode="CW" step="100">Aeronautical NDB Beacons</RangeEntry>
-  <RangeEntry minFrequency="200000" maxFrequency="255000" color="80FF0000" mode="AM" step="100">Longwave AM Broadcast</RangeEntry>
-  <RangeEntry minFrequency="255000" maxFrequency="283500" color="80FF0000" mode="AM" step="100">Longwave Broadcast and NDB Beacons</RangeEntry>
+  <RangeEntry minFrequency="200000" maxFrequency="255000" color="005D8FA3" mode="CW" step="100">Aeronautical NDB Beacons</RangeEntry>
+  <RangeEntry minFrequency="255000" maxFrequency="283500" color="005D8FA3" mode="CW" step="100">Aeronautical NDB Beacons</RangeEntry>
   <RangeEntry minFrequency="283500" maxFrequency="285000" color="80008080" mode="CW" step="100">Maritime and Aeronautical Beacons</RangeEntry>
   <RangeEntry minFrequency="285000" maxFrequency="325000" color="80008080" mode="CW" step="100">Maritime and Aeronautical Beacons</RangeEntry>
   <RangeEntry minFrequency="325000" maxFrequency="335000" color="005D8FA3" mode="CW" step="100">Aeronautical and Marine Beacons</RangeEntry>
   <RangeEntry minFrequency="335000" maxFrequency="405000" color="005D8FA3" mode="CW" step="100">Aeronautical NDB Beacons</RangeEntry>
   <RangeEntry minFrequency="405000" maxFrequency="415000" color="8000FFFF" mode="CW" step="100">Radionavigation and Direction Finding</RangeEntry>
   <RangeEntry minFrequency="415000" maxFrequency="472000" color="80008080" mode="USB" step="100">Maritime Mobile and Aeronautical Nav</RangeEntry>
-  <RangeEntry minFrequency="472000" maxFrequency="479000" color="00B8828C" mode="CW" step="100">Amateur Radio (630m Band, CW Only)</RangeEntry>
+  <RangeEntry minFrequency="472000" maxFrequency="474000" color="00B8828C" mode="CW" step="100">Amateur Radio (630m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="474000" maxFrequency="476000" color="00B8828C" mode="USB" step="100">Amateur Radio (630m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="476000" maxFrequency="479000" color="00B8828C" mode="LSB" step="100">Amateur Radio (630m Band, Voice/CW)</RangeEntry>
   <RangeEntry minFrequency="479000" maxFrequency="495000" color="80008080" mode="USB" step="100">Maritime Mobile and Aeronautical Nav</RangeEntry>
   <RangeEntry minFrequency="495000" maxFrequency="505000" color="80008080" mode="NFM" step="100">Maritime Mobile (NAVDAT)</RangeEntry>
   <RangeEntry minFrequency="505000" maxFrequency="510000" color="80008080" mode="USB" step="100">Maritime Mobile and Aeronautical Nav</RangeEntry>
@@ -39,13 +43,12 @@
   <RangeEntry minFrequency="1606500" maxFrequency="1625000" color="000D800D" mode="USB" step="100">Utility, Marine and Land Mobile</RangeEntry>
   <RangeEntry minFrequency="1625000" maxFrequency="1635000" color="80FFA500" mode="RAW" step="100">Defense Radiolocation</RangeEntry>
   <RangeEntry minFrequency="1635000" maxFrequency="1800000" color="000D800D" mode="USB" step="100">Utility, Marine, Land Mobile and Radar</RangeEntry>
-  <RangeEntry minFrequency="1800000" maxFrequency="1810000" color="80FFA500" mode="RAW" step="100">Defense Radiolocation</RangeEntry>
-  <RangeEntry minFrequency="1810000" maxFrequency="1840000" color="00B8828C" mode="CW" step="100">Amateur Radio (160m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="1840000" maxFrequency="1845000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="1845000" maxFrequency="1860000" color="00B8828C" mode="LSB" step="100">Amateur Radio (160m Band, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="1860000" maxFrequency="1875000" color="00B8828C" mode="AM" step="100">Amateur Radio (160m Band, AM Encouraged)</RangeEntry>
-  <RangeEntry minFrequency="1875000" maxFrequency="1900000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, Advanced Licensees)</RangeEntry>
-  <RangeEntry minFrequency="1900000" maxFrequency="2000000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, Advanced/Experimental)</RangeEntry>
+  <RangeEntry minFrequency="1800000" maxFrequency="1810000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="1810000" maxFrequency="1835000" color="00B8828C" mode="CW" step="100">Amateur Radio (160m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="1835000" maxFrequency="1840000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="1840000" maxFrequency="1843000" color="00B8828C" mode="USB" step="100">Amateur Radio (160m Band, Data/Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="1843000" maxFrequency="1875000" color="00B8828C" mode="LSB" step="100">Amateur Radio (160m Band, Voice/Image)</RangeEntry>
+  <RangeEntry minFrequency="1875000" maxFrequency="2000000" color="00919104" mode="USB" step="100">Fixed and Mobile Services</RangeEntry>
   <RangeEntry minFrequency="2000000" maxFrequency="2025000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="2025000" maxFrequency="2045000" color="00919104" mode="USB" step="100">Defense and Weather Buoys</RangeEntry>
   <RangeEntry minFrequency="2045000" maxFrequency="2065000" color="00919104" mode="USB" step="100">Defense and Marine Communications</RangeEntry>
@@ -63,12 +66,12 @@
   <RangeEntry minFrequency="3155000" maxFrequency="3200000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="3200000" maxFrequency="3400000" color="00919104" mode="USB" step="100">Defense and Shortwave Broadcast</RangeEntry>
   <RangeEntry minFrequency="3400000" maxFrequency="3500000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
-  <RangeEntry minFrequency="3500000" maxFrequency="3510000" color="00B8828C" mode="CW" step="100">Amateur Radio (80m Band, CW DX Window)</RangeEntry>
-  <RangeEntry minFrequency="3510000" maxFrequency="3570000" color="00B8828C" mode="CW" step="100">Amateur Radio (80m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="3570000" maxFrequency="3600000" color="00B8828C" mode="USB" step="100">Amateur Radio (80m Band, Digital/RTTY)</RangeEntry>
-  <RangeEntry minFrequency="3600000" maxFrequency="3635000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="3635000" maxFrequency="3700000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, SSB General)</RangeEntry>
-  <RangeEntry minFrequency="3700000" maxFrequency="3800000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, SSB/Digital)</RangeEntry>
+  <RangeEntry minFrequency="3500000" maxFrequency="3535000" color="00B8828C" mode="CW" step="100">Amateur Radio (80m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="3535000" maxFrequency="3570000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="3570000" maxFrequency="3600000" color="00B8828C" mode="USB" step="100">Amateur Radio (80m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="3600000" maxFrequency="3700000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="3700000" maxFrequency="3776000" color="00919104" mode="USB" step="100">Fixed and Mobile Services (Not Amateur)</RangeEntry>
+  <RangeEntry minFrequency="3776000" maxFrequency="3800000" color="00B8828C" mode="LSB" step="100">Amateur Radio (80m Band, Voice, Advanced Only)</RangeEntry>
   <RangeEntry minFrequency="3800000" maxFrequency="3900000" color="00919104" mode="USB" step="100">Fixed and Mobile Services</RangeEntry>
   <RangeEntry minFrequency="3900000" maxFrequency="3950000" color="80D3D3D3" mode="USB" step="100">Aeronautical Mobile (OR) Service</RangeEntry>
   <RangeEntry minFrequency="3950000" maxFrequency="4063000" color="00919104" mode="USB" step="100">Fixed and Land Mobile Services</RangeEntry>
@@ -84,11 +87,7 @@
   <RangeEntry minFrequency="5060000" maxFrequency="5250000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="5250000" maxFrequency="5275000" color="00919104" mode="USB" step="100">Defense and Oceanographic Radar</RangeEntry>
   <RangeEntry minFrequency="5275000" maxFrequency="5351500" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
-  <RangeEntry minFrequency="5351500" maxFrequency="5354500" color="00B8828C" mode="USB" step="100">Amateur Radio (60m Band, Channel 1)</RangeEntry>
-  <RangeEntry minFrequency="5354500" maxFrequency="5357500" color="00B8828C" mode="USB" step="100">Amateur Radio (60m Band, Channel 2)</RangeEntry>
-  <RangeEntry minFrequency="5357500" maxFrequency="5360500" color="00B8828C" mode="USB" step="100">Amateur Radio (60m Band, Channel 3)</RangeEntry>
-  <RangeEntry minFrequency="5360500" maxFrequency="5363500" color="00B8828C" mode="USB" step="100">Amateur Radio (60m Band, Channel 4)</RangeEntry>
-  <RangeEntry minFrequency="5363500" maxFrequency="5366500" color="00B8828C" mode="USB" step="100">Amateur Radio (60m Band, Channel 5)</RangeEntry>
+  <RangeEntry minFrequency="5351500" maxFrequency="5366500" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="5366500" maxFrequency="5450000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="5450000" maxFrequency="5480000" color="00919104" mode="USB" step="100">Defense and Aviation (Off-Route)</RangeEntry>
   <RangeEntry minFrequency="5480000" maxFrequency="5680000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
@@ -99,18 +98,13 @@
   <RangeEntry minFrequency="6525000" maxFrequency="6685000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
   <RangeEntry minFrequency="6685000" maxFrequency="6765000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Off-Route)</RangeEntry>
   <RangeEntry minFrequency="6765000" maxFrequency="7000000" color="00919104" mode="USB" step="100">Defense and Land Mobile</RangeEntry>
-  <RangeEntry minFrequency="7000000" maxFrequency="7030000" color="00B8828C" mode="CW" step="100">Amateur Radio (40m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="7030000" maxFrequency="7040000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="7040000" maxFrequency="7060000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Digital Modes)</RangeEntry>
-  <RangeEntry minFrequency="7060000" maxFrequency="7074000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, SSB/Digital Mixed)</RangeEntry>
-  <RangeEntry minFrequency="7074000" maxFrequency="7080000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Digital/FT8)</RangeEntry>
-  <RangeEntry minFrequency="7080000" maxFrequency="7100000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="7100000" maxFrequency="7150000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, SSB General)</RangeEntry>
-  <RangeEntry minFrequency="7150000" maxFrequency="7200000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, SSB/Image)</RangeEntry>
-  <RangeEntry minFrequency="7200000" maxFrequency="7250000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, SSB Daytime)</RangeEntry>
-  <RangeEntry minFrequency="7250000" maxFrequency="7275000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, All Modes)</RangeEntry>
-  <RangeEntry minFrequency="7275000" maxFrequency="7290000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Digital/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="7290000" maxFrequency="7300000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Band Edge/Experimental)</RangeEntry>
+  <RangeEntry minFrequency="7000000" maxFrequency="7040000" color="00B8828C" mode="CW" step="100">Amateur Radio (40m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="7040000" maxFrequency="7060000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="7060000" maxFrequency="7074000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="7074000" maxFrequency="7080000" color="00B8828C" mode="USB" step="100">Amateur Radio (40m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="7080000" maxFrequency="7100000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="7100000" maxFrequency="7200000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, Voice/CW, Secondary)</RangeEntry>
+  <RangeEntry minFrequency="7200000" maxFrequency="7300000" color="00B8828C" mode="LSB" step="100">Amateur Radio (40m Band, Voice/CW, Secondary to Broadcasting)</RangeEntry>
   <RangeEntry minFrequency="7300000" maxFrequency="7450000" color="80FF0000" mode="AM" step="100">Shortwave Broadcast (41m)</RangeEntry>
   <RangeEntry minFrequency="7450000" maxFrequency="8100000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="8100000" maxFrequency="8195000" color="00919104" mode="USB" step="100">Defense and Marine</RangeEntry>
@@ -124,12 +118,9 @@
   <RangeEntry minFrequency="9900000" maxFrequency="9995000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="9995000" maxFrequency="10005000" color="80E3A869" mode="AM" step="100">Time Signal (10000 kHz)</RangeEntry>
   <RangeEntry minFrequency="10005000" maxFrequency="10100000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
-  <RangeEntry minFrequency="10100000" maxFrequency="10120000" color="00B8828C" mode="CW" step="100">Amateur Radio (30m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="10120000" maxFrequency="10130000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="10130000" maxFrequency="10135000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, Digital Modes)</RangeEntry>
-  <RangeEntry minFrequency="10135000" maxFrequency="10140000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, Digital/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="10140000" maxFrequency="10145000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, WICEN/Emergency)</RangeEntry>
-  <RangeEntry minFrequency="10145000" maxFrequency="10150000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, Digital/Experimental)</RangeEntry>
+  <RangeEntry minFrequency="10100000" maxFrequency="10120000" color="00B8828C" mode="CW" step="100">Amateur Radio (30m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="10120000" maxFrequency="10131000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, Voice/CW, Domestic SSB)</RangeEntry>
+  <RangeEntry minFrequency="10131000" maxFrequency="10150000" color="00B8828C" mode="USB" step="100">Amateur Radio (30m Band, Data/CW)</RangeEntry>
   <RangeEntry minFrequency="10150000" maxFrequency="11175000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="11175000" maxFrequency="11275000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Off-Route)</RangeEntry>
   <RangeEntry minFrequency="11275000" maxFrequency="11400000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
@@ -144,16 +135,11 @@
   <RangeEntry minFrequency="13550000" maxFrequency="13570000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="13570000" maxFrequency="13870000" color="80FF0000" mode="AM" step="100">Shortwave Broadcast (22m)</RangeEntry>
   <RangeEntry minFrequency="13870000" maxFrequency="14000000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
-  <RangeEntry minFrequency="14000000" maxFrequency="14070000" color="00B8828C" mode="CW" step="100">Amateur Radio (20m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="14070000" maxFrequency="14089000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="14089000" maxFrequency="14099000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Digital/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="14099000" maxFrequency="14101000" color="00B8828C" mode="CW" step="100">Amateur Radio (20m Band, Beacons)</RangeEntry>
-  <RangeEntry minFrequency="14101000" maxFrequency="14112000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Digital)</RangeEntry>
-  <RangeEntry minFrequency="14112000" maxFrequency="14125000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="14125000" maxFrequency="14175000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, SSB General)</RangeEntry>
-  <RangeEntry minFrequency="14175000" maxFrequency="14230000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="14230000" maxFrequency="14300000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Image/Emergency)</RangeEntry>
-  <RangeEntry minFrequency="14300000" maxFrequency="14350000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="14000000" maxFrequency="14070000" color="00B8828C" mode="CW" step="100">Amateur Radio (20m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="14070000" maxFrequency="14099000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="14099000" maxFrequency="14101000" color="00B8828C" mode="CW" step="100">Amateur Radio (20m Band, IBP Beacons)</RangeEntry>
+  <RangeEntry minFrequency="14101000" maxFrequency="14112000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="14112000" maxFrequency="14350000" color="00B8828C" mode="USB" step="100">Amateur Radio (20m Band, Voice/CW)</RangeEntry>
   <RangeEntry minFrequency="14350000" maxFrequency="14990000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="14990000" maxFrequency="15010000" color="80E3A869" mode="AM" step="100">Time Signal (15000 kHz)</RangeEntry>
   <RangeEntry minFrequency="15010000" maxFrequency="15100000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Off-Route)</RangeEntry>
@@ -168,12 +154,10 @@
   <RangeEntry minFrequency="17970000" maxFrequency="18030000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Off-Route)</RangeEntry>
   <RangeEntry minFrequency="18030000" maxFrequency="18052000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="18052000" maxFrequency="18068000" color="80FF8C00" mode="USB" step="100">Defense and Space Research</RangeEntry>
-  <RangeEntry minFrequency="18068000" maxFrequency="18095000" color="00B8828C" mode="CW" step="100">Amateur Radio (17m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="18095000" maxFrequency="18105000" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="18105000" maxFrequency="18109500" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, Digital/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="18109500" maxFrequency="18110500" color="00B8828C" mode="CW" step="100">Amateur Radio (17m Band, Beacons)</RangeEntry>
-  <RangeEntry minFrequency="18110500" maxFrequency="18120000" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, All Modes)</RangeEntry>
-  <RangeEntry minFrequency="18120000" maxFrequency="18168000" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="18068000" maxFrequency="18095000" color="00B8828C" mode="CW" step="100">Amateur Radio (17m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="18095000" maxFrequency="18109000" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="18109000" maxFrequency="18111000" color="00B8828C" mode="CW" step="100">Amateur Radio (17m Band, IBP Beacons)</RangeEntry>
+  <RangeEntry minFrequency="18111000" maxFrequency="18168000" color="00B8828C" mode="USB" step="100">Amateur Radio (17m Band, Voice/CW)</RangeEntry>
   <RangeEntry minFrequency="18168000" maxFrequency="18780000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="18780000" maxFrequency="18900000" color="80008080" mode="USB" step="100">Maritime Mobile</RangeEntry>
   <RangeEntry minFrequency="18900000" maxFrequency="19020000" color="80FF0000" mode="AM" step="100">Shortwave Broadcast</RangeEntry>
@@ -183,18 +167,10 @@
   <RangeEntry minFrequency="19990000" maxFrequency="19995000" color="80E3A869" mode="AM" step="100">Time Signal and Space Research</RangeEntry>
   <RangeEntry minFrequency="19995000" maxFrequency="20010000" color="80E3A869" mode="AM" step="100">Time Signal (20000 kHz)</RangeEntry>
   <RangeEntry minFrequency="20010000" maxFrequency="21000000" color="00919104" mode="USB" step="100">Defense and Mobile Communications</RangeEntry>
-  <RangeEntry minFrequency="21000000" maxFrequency="21070000" color="00B8828C" mode="CW" step="100">Amateur Radio (15m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="21070000" maxFrequency="21110000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="21110000" maxFrequency="21150000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, RTTY/Data)</RangeEntry>
-  <RangeEntry minFrequency="21150000" maxFrequency="21190000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, Digital/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="21190000" maxFrequency="21200000" color="00B8828C" mode="CW" step="100">Amateur Radio (15m Band, Beacons)</RangeEntry>
-  <RangeEntry minFrequency="21200000" maxFrequency="21225000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="21225000" maxFrequency="21250000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="21250000" maxFrequency="21300000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, SSB General)</RangeEntry>
-  <RangeEntry minFrequency="21300000" maxFrequency="21335000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="21335000" maxFrequency="21345000" color="804169E1" mode="NFM" step="100">Amateur Radio (15m Band, Satellite)</RangeEntry>
-  <RangeEntry minFrequency="21345000" maxFrequency="21400000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, All Modes)</RangeEntry>
-  <RangeEntry minFrequency="21400000" maxFrequency="21450000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, SSB/Digital)</RangeEntry>
+  <RangeEntry minFrequency="21000000" maxFrequency="21070000" color="00B8828C" mode="CW" step="100">Amateur Radio (15m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="21070000" maxFrequency="21149000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="21149000" maxFrequency="21151000" color="00B8828C" mode="CW" step="100">Amateur Radio (15m Band, IBP Beacons)</RangeEntry>
+  <RangeEntry minFrequency="21151000" maxFrequency="21450000" color="00B8828C" mode="USB" step="100">Amateur Radio (15m Band, Voice/CW)</RangeEntry>
   <RangeEntry minFrequency="21450000" maxFrequency="21850000" color="80FF0000" mode="AM" step="100">Shortwave Broadcast</RangeEntry>
   <RangeEntry minFrequency="21850000" maxFrequency="21924000" color="00919104" mode="USB" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="21924000" maxFrequency="22000000" color="005D8FA3" mode="USB" step="100">Aviation HF Voice (Air Route)</RangeEntry>
@@ -204,14 +180,10 @@
   <RangeEntry minFrequency="23350000" maxFrequency="24450000" color="00919104" mode="USB" step="100">Defense and Land Mobile</RangeEntry>
   <RangeEntry minFrequency="24450000" maxFrequency="24600000" color="00919104" mode="USB" step="100">Defense and Land Mobile</RangeEntry>
   <RangeEntry minFrequency="24600000" maxFrequency="24890000" color="00919104" mode="USB" step="100">Defense and Land Mobile</RangeEntry>
-  <RangeEntry minFrequency="24890000" maxFrequency="24900000" color="00B8828C" mode="CW" step="100">Amateur Radio (12m Band, CW Only)</RangeEntry>
-  <RangeEntry minFrequency="24900000" maxFrequency="24915000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="24915000" maxFrequency="24920000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, RTTY/Data)</RangeEntry>
-  <RangeEntry minFrequency="24920000" maxFrequency="24925000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, Packet/Automatic)</RangeEntry>
-  <RangeEntry minFrequency="24925000" maxFrequency="24929500" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, Digital/Experimental)</RangeEntry>
-  <RangeEntry minFrequency="24929500" maxFrequency="24930500" color="00B8828C" mode="CW" step="100">Amateur Radio (12m Band, Beacons)</RangeEntry>
-  <RangeEntry minFrequency="24930500" maxFrequency="24940000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="24940000" maxFrequency="24990000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="24890000" maxFrequency="24910000" color="00B8828C" mode="CW" step="100">Amateur Radio (12m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="24910000" maxFrequency="24929000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="24929000" maxFrequency="24931000" color="00B8828C" mode="CW" step="100">Amateur Radio (12m Band, IBP Beacons)</RangeEntry>
+  <RangeEntry minFrequency="24931000" maxFrequency="24990000" color="00B8828C" mode="USB" step="100">Amateur Radio (12m Band, Voice/CW)</RangeEntry>
   <RangeEntry minFrequency="24990000" maxFrequency="25010000" color="80E3A869" mode="AM" step="100">Time Signal (25000 kHz)</RangeEntry>
   <RangeEntry minFrequency="25010000" maxFrequency="25070000" color="00919104" mode="USB" step="100">Defense and Mobile Communications</RangeEntry>
   <RangeEntry minFrequency="25070000" maxFrequency="25210000" color="80008080" mode="USB" step="100">Maritime Mobile</RangeEntry>
@@ -219,16 +191,20 @@
   <RangeEntry minFrequency="25550000" maxFrequency="25670000" color="80DAA520" mode="RAW" step="100">Radio Astronomy</RangeEntry>
   <RangeEntry minFrequency="25670000" maxFrequency="26100000" color="80FF0000" mode="AM" step="100">Shortwave Broadcast</RangeEntry>
   <RangeEntry minFrequency="26100000" maxFrequency="26175000" color="80008080" mode="USB" step="100">Maritime Mobile</RangeEntry>
-  <RangeEntry minFrequency="26175000" maxFrequency="27500000" color="00919104" mode="USB" step="100">Defense and Mobile Communications</RangeEntry>
+  <RangeEntry minFrequency="26175000" maxFrequency="26965000" color="00919104" mode="USB" step="100">Defense and Mobile Communications</RangeEntry>
+  <RangeEntry minFrequency="26965000" maxFrequency="27405000" color="80FF0000" mode="AM" step="10000">27 MHz CB (HF CB, 40 channels)</RangeEntry>
+  <RangeEntry minFrequency="27405000" maxFrequency="27500000" color="00919104" mode="USB" step="100">Defense and Mobile Communications</RangeEntry>
   <RangeEntry minFrequency="27500000" maxFrequency="28000000" color="80800080" mode="RAW" step="100">Meteorological Aids and Mobile</RangeEntry>
-  <RangeEntry minFrequency="28000000" maxFrequency="28070000" color="00B8828C" mode="CW" step="100">Amateur Radio (10m Band, CW/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="28070000" maxFrequency="28190000" color="00B8828C" mode="USB" step="100">Amateur Radio (10m Band, Digital/RTTY)</RangeEntry>
-  <RangeEntry minFrequency="28190000" maxFrequency="28225000" color="00B8828C" mode="CW" step="100">Amateur Radio (10m Band, International Beacons)</RangeEntry>
-  <RangeEntry minFrequency="28225000" maxFrequency="28500000" color="00B8828C" mode="USB" step="100">Amateur Radio (10m Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="28500000" maxFrequency="29000000" color="00B8828C" mode="USB" step="100">Amateur Radio (10m Band, SSB General)</RangeEntry>
-  <RangeEntry minFrequency="29000000" maxFrequency="29200000" color="00B8828C" mode="NFM" step="100">Amateur Radio (10m Band, FM Simplex/Packet)</RangeEntry>
-  <RangeEntry minFrequency="29200000" maxFrequency="29500000" color="00B8828C" mode="NFM" step="100">Amateur Radio (10m Band, FM Repeater Inputs)</RangeEntry>
-  <RangeEntry minFrequency="29500000" maxFrequency="29700000" color="00B8828C" mode="NFM" step="100">Amateur Radio (10m Band, FM Repeater Outputs/Satellite)</RangeEntry>
+  <RangeEntry minFrequency="28000000" maxFrequency="28070000" color="00B8828C" mode="CW" step="100">Amateur Radio (10m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="28070000" maxFrequency="28190000" color="00B8828C" mode="USB" step="100">Amateur Radio (10m Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="28190000" maxFrequency="28200000" color="00B8828C" mode="CW" step="100">Amateur Radio (10m Band, Beacons, Time Shared)</RangeEntry>
+  <RangeEntry minFrequency="28200000" maxFrequency="28300000" color="00B8828C" mode="CW" step="100">Amateur Radio (10m Band, Beacons, Continuous)</RangeEntry>
+  <RangeEntry minFrequency="28300000" maxFrequency="29100000" color="00B8828C" mode="USB" step="100">Amateur Radio (10m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="29100000" maxFrequency="29300000" color="00B8828C" mode="NFM" step="10000">Amateur Radio (10m Band, Voice, Wideband)</RangeEntry>
+  <RangeEntry minFrequency="29300000" maxFrequency="29510000" color="00B8828C" mode="NFM" step="10000">Amateur Radio (10m Band, Satellite)</RangeEntry>
+  <RangeEntry minFrequency="29510000" maxFrequency="29590000" color="00B8828C" mode="NFM" step="10000">Amateur Radio (10m Band, FM Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="29590000" maxFrequency="29610000" color="00B8828C" mode="NFM" step="10000">Amateur Radio (10m Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="29610000" maxFrequency="29700000" color="00B8828C" mode="NFM" step="10000">Amateur Radio (10m Band, FM Repeater Output)</RangeEntry>
   <RangeEntry minFrequency="29700000" maxFrequency="30005000" color="00919104" mode="NFM" step="100">Defense and Land Mobile</RangeEntry>
   <RangeEntry minFrequency="30005000" maxFrequency="30010000" color="80D2B48C" mode="NFM" step="100">Space Research and Operations</RangeEntry>
   <RangeEntry minFrequency="30010000" maxFrequency="37500000" color="00919104" mode="NFM" step="100">Defense and Land Mobile</RangeEntry>
@@ -238,32 +214,50 @@
   <RangeEntry minFrequency="39000000" maxFrequency="39986000" color="80FF8C00" mode="NFM" step="100">Defense and Space Research</RangeEntry>
   <RangeEntry minFrequency="39986000" maxFrequency="40020000" color="80999999" mode="NFM" step="100">Earth Exploration-Satellite (Active)</RangeEntry>
   <RangeEntry minFrequency="40020000" maxFrequency="50000000" color="00919104" mode="NFM" step="100">Mobile and Earth Exploration-Satellite</RangeEntry>
-  <RangeEntry minFrequency="50000000" maxFrequency="50100000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, CW/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="50100000" maxFrequency="50300000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="50300000" maxFrequency="50400000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, Digital/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="50400000" maxFrequency="50500000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, Australian Beacons)</RangeEntry>
-  <RangeEntry minFrequency="50500000" maxFrequency="51000000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, General Operation)</RangeEntry>
-  <RangeEntry minFrequency="51000000" maxFrequency="52000000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, Crossband/Experimental)</RangeEntry>
-  <RangeEntry minFrequency="52000000" maxFrequency="53000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (6m Band, FM Simplex/Digital)</RangeEntry>
-  <RangeEntry minFrequency="53000000" maxFrequency="54000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (6m Band, FM Repeaters)</RangeEntry>
+  <RangeEntry minFrequency="50000000" maxFrequency="50030000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, IBP Beacons)</RangeEntry>
+  <RangeEntry minFrequency="50030000" maxFrequency="50080000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, International Beacons)</RangeEntry>
+  <RangeEntry minFrequency="50080000" maxFrequency="50105000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="50105000" maxFrequency="50220000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="50220000" maxFrequency="50330000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, Data)</RangeEntry>
+  <RangeEntry minFrequency="50330000" maxFrequency="50400000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="50400000" maxFrequency="50500000" color="00B8828C" mode="CW" step="100">Amateur Radio (6m Band, Domestic Beacons)</RangeEntry>
+  <RangeEntry minFrequency="50500000" maxFrequency="52000000" color="00B8828C" mode="USB" step="100">Amateur Radio (6m Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="52000000" maxFrequency="52500000" color="00B8828C" mode="RAW" step="100">Amateur Radio (6m Band, All Modes, Experimental Wideband)</RangeEntry>
+  <RangeEntry minFrequency="52500000" maxFrequency="52537500" color="00B8828C" mode="NFM" step="25000">Amateur Radio (6m Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="52537500" maxFrequency="53000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (6m Band, FM Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="53000000" maxFrequency="53550000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (6m Band, Simplex)</RangeEntry>
+  <RangeEntry minFrequency="53550000" maxFrequency="54000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (6m Band, FM Repeater Output)</RangeEntry>
   <RangeEntry minFrequency="54000000" maxFrequency="56000000" color="80FFA500" mode="NFM" step="100">Radiolocation (Wind Profiler)</RangeEntry>
   <RangeEntry minFrequency="56000000" maxFrequency="70000000" color="00919104" mode="NFM" step="100">Fixed and Land Mobile</RangeEntry>
   <RangeEntry minFrequency="70000000" maxFrequency="74800000" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
   <RangeEntry minFrequency="74800000" maxFrequency="75200000" color="005D8FA3" mode="CW" step="100">Aeronautical Marker Beacons</RangeEntry>
-  <RangeEntry minFrequency="75200000" maxFrequency="88000000" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
+  <RangeEntry minFrequency="75200000" maxFrequency="87500000" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
+  <RangeEntry minFrequency="87500000" maxFrequency="88000000" color="80FF0000" mode="WFM" step="100">FM Broadcasting</RangeEntry>
   <RangeEntry minFrequency="88000000" maxFrequency="108000000" color="80FF0000" mode="WFM" step="100">FM Broadcasting</RangeEntry>
-  <RangeEntry minFrequency="108000000" maxFrequency="117975000" color="005D8FA3" mode="NFM" step="100">Aviation (VOR/ILS)</RangeEntry>
-  <RangeEntry minFrequency="117975000" maxFrequency="137000000" color="005D8FA3" mode="USB" step="100">Aviation Air Traffic Control</RangeEntry>
+  <RangeEntry minFrequency="108000000" maxFrequency="117975000" color="005D8FA3" mode="AM" step="100">Aviation (VOR/ILS)</RangeEntry>
+  <RangeEntry minFrequency="117975000" maxFrequency="137000000" color="005D8FA3" mode="AM" step="100">Aviation Air Traffic Control (AM)</RangeEntry>
   <RangeEntry minFrequency="137000000" maxFrequency="138000000" color="80C8A2C8" mode="NFM" step="100">Meteorological and Mobile Satellite</RangeEntry>
   <RangeEntry minFrequency="138000000" maxFrequency="144000000" color="00919104" mode="NFM" step="100">Defense and Space Research</RangeEntry>
-  <RangeEntry minFrequency="144000000" maxFrequency="144100000" color="00B8828C" mode="CW" step="100">Amateur Radio (2m Band, CW/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="144100000" maxFrequency="144400000" color="00B8828C" mode="USB" step="100">Amateur Radio (2m Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="144400000" maxFrequency="145000000" color="00B8828C" mode="USB" step="100">Amateur Radio (2m Band, Digital/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="145000000" maxFrequency="145200000" color="00B8828C" mode="NFM" step="100">Amateur Radio (2m Band, FM Simplex/Packet)</RangeEntry>
-  <RangeEntry minFrequency="145200000" maxFrequency="145800000" color="00B8828C" mode="NFM" step="100">Amateur Radio (2m Band, FM Repeater Inputs)</RangeEntry>
-  <RangeEntry minFrequency="145800000" maxFrequency="146000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (2m Band, Satellite Downlink)</RangeEntry>
-  <RangeEntry minFrequency="146000000" maxFrequency="147000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (2m Band, FM Repeater Outputs)</RangeEntry>
-  <RangeEntry minFrequency="147000000" maxFrequency="148000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (2m Band, FM Simplex/Repeaters)</RangeEntry>
+  <RangeEntry minFrequency="144000000" maxFrequency="144025000" color="00B8828C" mode="USB" step="100">Amateur Radio (2m Band, Satellite)</RangeEntry>
+  <RangeEntry minFrequency="144025000" maxFrequency="144100000" color="00B8828C" mode="CW" step="100">Amateur Radio (2m Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="144100000" maxFrequency="144400000" color="00B8828C" mode="USB" step="100">Amateur Radio (2m Band, Voice/Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="144400000" maxFrequency="144600000" color="00B8828C" mode="CW" step="100">Amateur Radio (2m Band, Beacons)</RangeEntry>
+  <RangeEntry minFrequency="144600000" maxFrequency="144700000" color="00B8828C" mode="USB" step="100">Amateur Radio (2m Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="144700000" maxFrequency="144887500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Digital Voice/Data Simplex)</RangeEntry>
+  <RangeEntry minFrequency="144887500" maxFrequency="145062500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Digital Repeater Output, Block C)</RangeEntry>
+  <RangeEntry minFrequency="145062500" maxFrequency="145212500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Digital Voice/Data Simplex)</RangeEntry>
+  <RangeEntry minFrequency="145212500" maxFrequency="145412500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="145412500" maxFrequency="145487500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Simplex/Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="145487500" maxFrequency="145662500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Digital Repeater Input, Block C)</RangeEntry>
+  <RangeEntry minFrequency="145662500" maxFrequency="145800000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Simplex/Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="145800000" maxFrequency="146000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Satellite)</RangeEntry>
+  <RangeEntry minFrequency="146000000" maxFrequency="146412500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Repeater Input, Block A)</RangeEntry>
+  <RangeEntry minFrequency="146412500" maxFrequency="146612500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="146612500" maxFrequency="147012500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Repeater Output, Block A)</RangeEntry>
+  <RangeEntry minFrequency="147012500" maxFrequency="147387500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Repeater Output, Block B)</RangeEntry>
+  <RangeEntry minFrequency="147387500" maxFrequency="147562500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="147562500" maxFrequency="147612500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, Data/Simplex)</RangeEntry>
+  <RangeEntry minFrequency="147612500" maxFrequency="148000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (2m Band, FM Repeater Input, Block B)</RangeEntry>
   <RangeEntry minFrequency="148000000" maxFrequency="149900000" color="00919104" mode="NFM" step="100">Mobile and Mobile-Satellite</RangeEntry>
   <RangeEntry minFrequency="149900000" maxFrequency="150050000" color="8000008B" mode="NFM" step="100">Mobile-Satellite (Earth-to-space)</RangeEntry>
   <RangeEntry minFrequency="150050000" maxFrequency="153000000" color="80DAA520" mode="NFM" step="100">Fixed and Radio Astronomy</RangeEntry>
@@ -272,7 +266,7 @@
   <RangeEntry minFrequency="156487500" maxFrequency="156562500" color="80008080" mode="NFM" step="100">Maritime VHF DSC</RangeEntry>
   <RangeEntry minFrequency="156562500" maxFrequency="156762500" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
   <RangeEntry minFrequency="156762500" maxFrequency="156787500" color="80008080" mode="NFM" step="100">Maritime AIS (Long Range)</RangeEntry>
-  <RangeEntry minFrequency="156787500" maxFrequency="156812500" color="80008080" mode="AM" step="100">Maritime Distress (Channel 16)</RangeEntry>
+  <RangeEntry minFrequency="156787500" maxFrequency="156812500" color="80008080" mode="NFM" step="100">Maritime Distress (Channel 16)</RangeEntry>
   <RangeEntry minFrequency="156812500" maxFrequency="156837500" color="80008080" mode="NFM" step="100">Maritime AIS (Long Range)</RangeEntry>
   <RangeEntry minFrequency="156837500" maxFrequency="157187500" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
   <RangeEntry minFrequency="157187500" maxFrequency="157337500" color="00919104" mode="NFM" step="100">Fixed and Maritime Mobile-Satellite</RangeEntry>
@@ -281,8 +275,8 @@
   <RangeEntry minFrequency="161937500" maxFrequency="161962500" color="00919104" mode="NFM" step="100">Fixed and Mobile-Satellite</RangeEntry>
   <RangeEntry minFrequency="161962500" maxFrequency="162037500" color="80008080" mode="NFM" step="100">Maritime AIS and SAR</RangeEntry>
   <RangeEntry minFrequency="162037500" maxFrequency="174000000" color="00919104" mode="NFM" step="100">Fixed and Land Mobile</RangeEntry>
-  <RangeEntry minFrequency="174000000" maxFrequency="225000000" color="80FF0000" mode="NFM" step="100">TV Broadcasting</RangeEntry>
-  <RangeEntry minFrequency="225000000" maxFrequency="267000000" color="00919104" mode="NFM" step="100">Fixed / Mobile Services</RangeEntry>
+  <RangeEntry minFrequency="174000000" maxFrequency="230000000" color="80FF0000" mode="RAW" step="100">Digital Radio (DAB+) and Digital TV Broadcasting</RangeEntry>
+  <RangeEntry minFrequency="230000000" maxFrequency="267000000" color="00919104" mode="NFM" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="267000000" maxFrequency="273000000" color="80D2B48C" mode="NFM" step="100">Defense and Space Operations</RangeEntry>
   <RangeEntry minFrequency="273000000" maxFrequency="312000000" color="00919104" mode="NFM" step="100">Fixed / Mobile Services</RangeEntry>
   <RangeEntry minFrequency="312000000" maxFrequency="315000000" color="00919104" mode="NFM" step="100">Defense and Mobile-Satellite</RangeEntry>
@@ -300,36 +294,62 @@
   <RangeEntry minFrequency="406000000" maxFrequency="406100000" color="80000066" mode="NFM" step="100">Satellite EPIRB (406 MHz)</RangeEntry>
   <RangeEntry minFrequency="406100000" maxFrequency="410000000" color="80DAA520" mode="NFM" step="100">Fixed and Radio Astronomy</RangeEntry>
   <RangeEntry minFrequency="410000000" maxFrequency="420000000" color="80FF8C00" mode="LSB" step="100">Fixed and Space Research</RangeEntry>
-  <RangeEntry minFrequency="420000000" maxFrequency="432000000" color="80FFA500" mode="RAW" step="100">Defense Radiolocation</RangeEntry>
-  <RangeEntry minFrequency="432000000" maxFrequency="432100000" color="00B8828C" mode="CW" step="100">Amateur Radio (70cm Band, CW/Beacons)</RangeEntry>
-  <RangeEntry minFrequency="432100000" maxFrequency="433000000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="433000000" maxFrequency="433525000" color="00B8828C" mode="NFM" step="100">Amateur Radio (70cm Band, FM Simplex/Repeater Inputs)</RangeEntry>
-  <RangeEntry minFrequency="433525000" maxFrequency="435000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (70cm Band, FM Repeater Inputs)</RangeEntry>
-  <RangeEntry minFrequency="435000000" maxFrequency="438000000" color="804169E1" mode="USB" step="100">Amateur Radio (70cm Band, Satellite/Wideband)</RangeEntry>
-  <RangeEntry minFrequency="438000000" maxFrequency="438900000" color="00B8828C" mode="NFM" step="100">Amateur Radio (70cm Band, FM Repeater Outputs)</RangeEntry>
-  <RangeEntry minFrequency="438900000" maxFrequency="439775000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, Digital/FM Simplex)</RangeEntry>
-  <RangeEntry minFrequency="439775000" maxFrequency="440000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (70cm Band, Repeater Outputs/Digital Calling)</RangeEntry>
-  <RangeEntry minFrequency="440000000" maxFrequency="450000000" color="80FFA500" mode="NFM" step="100">Defense Radiolocation</RangeEntry>
+  <RangeEntry minFrequency="420000000" maxFrequency="430000000" color="80FFA500" mode="RAW" step="100">Defense Radiolocation</RangeEntry>
+  <RangeEntry minFrequency="430000000" maxFrequency="431000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Links)</RangeEntry>
+  <RangeEntry minFrequency="431000000" maxFrequency="431937500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="431937500" maxFrequency="432100000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, CW)</RangeEntry>
+  <RangeEntry minFrequency="432100000" maxFrequency="432300000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, Voice/CW)</RangeEntry>
+  <RangeEntry minFrequency="432300000" maxFrequency="432400000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, Data/CW)</RangeEntry>
+  <RangeEntry minFrequency="432400000" maxFrequency="432600000" color="00B8828C" mode="CW" step="100">Amateur Radio (70cm Band, Beacons)</RangeEntry>
+  <RangeEntry minFrequency="432600000" maxFrequency="433050000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="433050000" maxFrequency="434000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, All Modes, LIPD Shared)</RangeEntry>
+  <RangeEntry minFrequency="434000000" maxFrequency="434500000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Links, LIPD Shared)</RangeEntry>
+  <RangeEntry minFrequency="434500000" maxFrequency="434790000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Digital Hotspot Input, LIPD Shared)</RangeEntry>
+  <RangeEntry minFrequency="434790000" maxFrequency="435000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="435000000" maxFrequency="438000000" color="00B8828C" mode="USB" step="100">Amateur Radio (70cm Band, Satellite)</RangeEntry>
+  <RangeEntry minFrequency="438000000" maxFrequency="438937500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="438937500" maxFrequency="439037500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="439037500" maxFrequency="439237500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Digital Simplex)</RangeEntry>
+  <RangeEntry minFrequency="439237500" maxFrequency="439612500" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, FM Simplex)</RangeEntry>
+  <RangeEntry minFrequency="439612500" maxFrequency="440000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="440000000" maxFrequency="441000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Links)</RangeEntry>
+  <RangeEntry minFrequency="441000000" maxFrequency="441500000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="441500000" maxFrequency="441800000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Digital Hotspot Output)</RangeEntry>
+  <RangeEntry minFrequency="441800000" maxFrequency="442000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Digital Hotspot Simplex)</RangeEntry>
+  <RangeEntry minFrequency="442000000" maxFrequency="449000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (70cm Band, Amateur TV, DVB-T)</RangeEntry>
+  <RangeEntry minFrequency="449000000" maxFrequency="450000000" color="00B8828C" mode="NFM" step="12500">Amateur Radio (70cm Band, Repeater Links)</RangeEntry>
   <RangeEntry minFrequency="450000000" maxFrequency="460000000" color="00919104" mode="NFM" step="12">Land Mobile / Commercial / Government</RangeEntry>
   <RangeEntry minFrequency="460000000" maxFrequency="470000000" color="00919104" mode="NFM" step="12">Land Mobile / Emergency Services / Fixed Links</RangeEntry>
   <RangeEntry minFrequency="470000000" maxFrequency="476425000" color="00919104" mode="NFM" step="12">Land Mobile / State Services</RangeEntry>
   <RangeEntry minFrequency="476425000" maxFrequency="477412500" color="80FF0000" mode="NFM" step="12">Citizens Band</RangeEntry>
   <RangeEntry minFrequency="477412500" maxFrequency="520000000" color="00919104" mode="NFM" step="12">Land Mobile / Government / Telemetry</RangeEntry>
-  <RangeEntry minFrequency="520000000" maxFrequency="694000000" color="80FF0000" mode="NFM" step="8000">Digital TV Broadcasting</RangeEntry>
+  <RangeEntry minFrequency="520000000" maxFrequency="694000000" color="80FF0000" mode="RAW" step="8000">Digital TV Broadcasting</RangeEntry>
   <RangeEntry minFrequency="694000000" maxFrequency="790000000" color="00919104" mode="NFM" step="1000">Mobile Broadband (LTE / 5G)</RangeEntry>
   <RangeEntry minFrequency="790000000" maxFrequency="862000000" color="00919104" mode="NFM" step="100">Mobile (IMT) and Defense</RangeEntry>
   <RangeEntry minFrequency="862000000" maxFrequency="890000000" color="00919104" mode="NFM" step="100">Mobile (IMT) and Defense</RangeEntry>
-  <RangeEntry minFrequency="890000000" maxFrequency="902000000" color="80FFA500" mode="NFM" step="100">Fixed and Defense Radiolocation</RangeEntry>
+  <RangeEntry minFrequency="890000000" maxFrequency="902000000" color="00919104" mode="NFM" step="100">Mobile (IMT, 900 MHz uplink)</RangeEntry>
   <RangeEntry minFrequency="902000000" maxFrequency="928000000" color="00B8828C" mode="NFM" step="100">Fixed, Amateur and Radiolocation</RangeEntry>
-  <RangeEntry minFrequency="928000000" maxFrequency="942000000" color="80FFA500" mode="NFM" step="100">Fixed and Radiolocation</RangeEntry>
-  <RangeEntry minFrequency="942000000" maxFrequency="960000000" color="00919104" mode="NFM" step="100">Fixed and Mobile</RangeEntry>
+  <RangeEntry minFrequency="928000000" maxFrequency="935000000" color="80FFA500" mode="NFM" step="100">Fixed and Radiolocation</RangeEntry>
+  <RangeEntry minFrequency="935000000" maxFrequency="942000000" color="00919104" mode="NFM" step="100">Mobile (IMT, 900 MHz downlink)</RangeEntry>
+  <RangeEntry minFrequency="942000000" maxFrequency="960000000" color="00919104" mode="NFM" step="100">Mobile (IMT, 900 MHz downlink)</RangeEntry>
   <RangeEntry minFrequency="960000000" maxFrequency="1215000000" color="005D8FA3" mode="RAW" step="100">Aeronautical (DME/TACAN)</RangeEntry>
   <RangeEntry minFrequency="1215000000" maxFrequency="1240000000" color="80999999" mode="RAW" step="100">Earth Exploration and RNSS</RangeEntry>
-  <RangeEntry minFrequency="1240000000" maxFrequency="1250000000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, Beacons and Narrowband)</RangeEntry>
-  <RangeEntry minFrequency="1250000000" maxFrequency="1260000000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, EME and Weak Signal)</RangeEntry>
-  <RangeEntry minFrequency="1260000000" maxFrequency="1270000000" color="804169E1" mode="NFM" step="100">Amateur Radio (23cm Band, Satellite)</RangeEntry>
-  <RangeEntry minFrequency="1270000000" maxFrequency="1290000000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, Wideband/ATV/Digital)</RangeEntry>
-  <RangeEntry minFrequency="1290000000" maxFrequency="1300000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (23cm Band, FM/Repeaters)</RangeEntry>
+  <RangeEntry minFrequency="1240000000" maxFrequency="1257500000" color="00B8828C" mode="RAW" step="100">Amateur Radio (23cm Band, Amateur TV)</RangeEntry>
+  <RangeEntry minFrequency="1257500000" maxFrequency="1258000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="1258000000" maxFrequency="1260000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Experimental)</RangeEntry>
+  <RangeEntry minFrequency="1260000000" maxFrequency="1270000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Satellite)</RangeEntry>
+  <RangeEntry minFrequency="1270000000" maxFrequency="1273000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Experimental)</RangeEntry>
+  <RangeEntry minFrequency="1273000000" maxFrequency="1274000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Legacy Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="1274000000" maxFrequency="1293000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Experimental)</RangeEntry>
+  <RangeEntry minFrequency="1293000000" maxFrequency="1294000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Legacy Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="1294000000" maxFrequency="1296000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Experimental)</RangeEntry>
+  <RangeEntry minFrequency="1296000000" maxFrequency="1296100000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, CW/Data)</RangeEntry>
+  <RangeEntry minFrequency="1296100000" maxFrequency="1296400000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, Voice/Data)</RangeEntry>
+  <RangeEntry minFrequency="1296400000" maxFrequency="1296600000" color="00B8828C" mode="CW" step="100">Amateur Radio (23cm Band, Beacons)</RangeEntry>
+  <RangeEntry minFrequency="1296600000" maxFrequency="1297500000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Simplex)</RangeEntry>
+  <RangeEntry minFrequency="1297500000" maxFrequency="1298000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="1298000000" maxFrequency="1299000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (23cm Band, Simplex)</RangeEntry>
+  <RangeEntry minFrequency="1299000000" maxFrequency="1300000000" color="00B8828C" mode="USB" step="100">Amateur Radio (23cm Band, EME/Narrowband)</RangeEntry>
   <RangeEntry minFrequency="1300000000" maxFrequency="1350000000" color="005D8FA3" mode="RAW" step="100">Aeronautical and RNSS</RangeEntry>
   <RangeEntry minFrequency="1350000000" maxFrequency="1400000000" color="80FFA500" mode="NFM" step="100">Defense Radiolocation and RA</RangeEntry>
   <RangeEntry minFrequency="1400000000" maxFrequency="1427000000" color="80999999" mode="RAW" step="100">Earth Exploration (Passive) and RA</RangeEntry>
@@ -357,21 +377,21 @@
   <RangeEntry minFrequency="2170000000" maxFrequency="2200000000" color="80000066" mode="NFM" step="100">Mobile-Satellite (space-to-Earth)</RangeEntry>
   <RangeEntry minFrequency="2200000000" maxFrequency="2290000000" color="80999999" mode="NFM" step="100">Space Ops and Earth Exploration</RangeEntry>
   <RangeEntry minFrequency="2290000000" maxFrequency="2300000000" color="80FF8C00" mode="NFM" step="100">Fixed and Deep Space Research</RangeEntry>
-  <RangeEntry minFrequency="2300000000" maxFrequency="2300150000" color="00B8828C" mode="CW" step="100">Amateur Radio (13cm, Weak Signal/EME - Proposed Co-Primary)</RangeEntry>
-  <RangeEntry minFrequency="2300150000" maxFrequency="2302000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm, CW/Narrowband Digital)</RangeEntry>
-  <RangeEntry minFrequency="2302000000" maxFrequency="2312000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm, All Modes)</RangeEntry>
-  <RangeEntry minFrequency="2312000000" maxFrequency="2390000000" color="00919104" mode="NFM" step="100">Fixed/Mobile (IMT/LTE/5G) - Primary</RangeEntry>
-  <RangeEntry minFrequency="2390000000" maxFrequency="2400000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm, All Modes - Terrestrial)</RangeEntry>
-  <RangeEntry minFrequency="2400000000" maxFrequency="2400050000" color="00B8828C" mode="CW" step="100">Amateur Radio (13cm, CW Beacons)</RangeEntry>
-  <RangeEntry minFrequency="2400050000" maxFrequency="2400100000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm, SSB/CW/Digital)</RangeEntry>
-  <RangeEntry minFrequency="2400100000" maxFrequency="2417000000" color="00919104" mode="NFM" step="100">ISM (Wi-Fi/Bluetooth) - Primary</RangeEntry>
-  <RangeEntry minFrequency="2417000000" maxFrequency="2424000000" color="00919104" mode="NFM" step="100">Wi-Fi Ch1-2 / ISM</RangeEntry>
-  <RangeEntry minFrequency="2424000000" maxFrequency="2425000000" color="00B8828C" mode="CW" step="100">Amateur Radio (13cm, CW/Weak Signal)</RangeEntry>
-  <RangeEntry minFrequency="2425000000" maxFrequency="2427000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm, SSB/Digital)</RangeEntry>
-  <RangeEntry minFrequency="2427000000" maxFrequency="2435000000" color="00919104" mode="NFM" step="100">Wi-Fi Ch5-8 / ISM</RangeEntry>
-  <RangeEntry minFrequency="2435000000" maxFrequency="2440000000" color="00919104" mode="NFM" step="100">Bluetooth/Zigbee / ISM</RangeEntry>
-  <RangeEntry minFrequency="2440000000" maxFrequency="2450000000" color="00B8828C" mode="USB" step="100">Amateur Radio / Satellite (13cm, Shared with ISM)</RangeEntry>
-  <RangeEntry minFrequency="2450000000" maxFrequency="2483500000" color="804169E1" mode="NFM" step="100">Amateur Radio (13cm, ISM/Satellite)</RangeEntry>
+  <RangeEntry minFrequency="2300000000" maxFrequency="2302000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm Band, Narrowband Modes)</RangeEntry>
+  <RangeEntry minFrequency="2302000000" maxFrequency="2400000000" color="00919104" mode="NFM" step="100">Fixed/Mobile (IMT/LTE/5G) - Primary</RangeEntry>
+  <RangeEntry minFrequency="2400000000" maxFrequency="2403000000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm Band, Satellites)</RangeEntry>
+  <RangeEntry minFrequency="2403000000" maxFrequency="2403100000" color="00B8828C" mode="CW" step="100">Amateur Radio (13cm Band, EME CW/Data)</RangeEntry>
+  <RangeEntry minFrequency="2403100000" maxFrequency="2403400000" color="00B8828C" mode="USB" step="100">Amateur Radio (13cm Band, Voice/Data)</RangeEntry>
+  <RangeEntry minFrequency="2403400000" maxFrequency="2403600000" color="00B8828C" mode="CW" step="100">Amateur Radio (13cm Band, Beacons)</RangeEntry>
+  <RangeEntry minFrequency="2403600000" maxFrequency="2405000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (13cm Band, Simplex)</RangeEntry>
+  <RangeEntry minFrequency="2405000000" maxFrequency="2406000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (13cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="2406000000" maxFrequency="2424000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (13cm Band, Amateur TV)</RangeEntry>
+  <RangeEntry minFrequency="2424000000" maxFrequency="2425000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (13cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="2425000000" maxFrequency="2426000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (13cm Band, Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="2426000000" maxFrequency="2430000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (13cm Band, Wideband Data)</RangeEntry>
+  <RangeEntry minFrequency="2430000000" maxFrequency="2448000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (13cm Band, Amateur TV)</RangeEntry>
+  <RangeEntry minFrequency="2448000000" maxFrequency="2450000000" color="00B8828C" mode="NFM" step="100">Amateur Radio (13cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="2450000000" maxFrequency="2483500000" color="00919104" mode="NFM" step="100">ISM (Wi-Fi/Bluetooth)</RangeEntry>
   <RangeEntry minFrequency="2483500000" maxFrequency="2490000000" color="8000008B" mode="NFM" step="100">Mobile and Radiodetermination-Satellite (Earth-to-space)</RangeEntry>
   <RangeEntry minFrequency="2490000000" maxFrequency="2495000000" color="8000008B" mode="NFM" step="100">Mobile-Satellite (Earth-to-space) / RDSS</RangeEntry>
   <RangeEntry minFrequency="2495000000" maxFrequency="2500000000" color="8000008B" mode="NFM" step="100">Radiodetermination-Satellite Service (RDSS)</RangeEntry>
@@ -386,9 +406,24 @@
   <RangeEntry minFrequency="2700000000" maxFrequency="2900000000" color="005D8FA3" mode="RAW" step="100">Aeronautical Radionavigation / Radiolocation (Radar)</RangeEntry>
   <RangeEntry minFrequency="2900000000" maxFrequency="3100000000" color="80FFA500" mode="RAW" step="100">Radiolocation (Surveillance Radar) / Radionavigation</RangeEntry>
   <RangeEntry minFrequency="3100000000" maxFrequency="3300000000" color="80FFA500" mode="RAW" step="100">Radiolocation / Defense Radar / Space Research (Active)</RangeEntry>
-  <RangeEntry minFrequency="3300000000" maxFrequency="3400000000" color="80FFA500" mode="NFM" step="100">Radiolocation / Mobile (IMT) / 5G Mid-Band</RangeEntry>
+  <RangeEntry minFrequency="3300000000" maxFrequency="3302000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (9cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="3302000000" maxFrequency="3320000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, Amateur TV)</RangeEntry>
+  <RangeEntry minFrequency="3320000000" maxFrequency="3332000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, Wideband Data/Voice)</RangeEntry>
+  <RangeEntry minFrequency="3332000000" maxFrequency="3339000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, Radio Astronomy Primary, All Modes Outside Exclusion Zones)</RangeEntry>
+  <RangeEntry minFrequency="3339000000" maxFrequency="3345800000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="3345800000" maxFrequency="3352500000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, Radio Astronomy Primary, All Modes Outside Exclusion Zones)</RangeEntry>
+  <RangeEntry minFrequency="3352500000" maxFrequency="3356000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="3356000000" maxFrequency="3357000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (9cm Band, Repeater Output)</RangeEntry>
+  <RangeEntry minFrequency="3357000000" maxFrequency="3358000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="3358000000" maxFrequency="3394000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, Amateur TV/Wideband Data)</RangeEntry>
+  <RangeEntry minFrequency="3394000000" maxFrequency="3396000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, All Modes)</RangeEntry>
+  <RangeEntry minFrequency="3396000000" maxFrequency="3397000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (9cm Band, Repeater Input)</RangeEntry>
+  <RangeEntry minFrequency="3397000000" maxFrequency="3398000000" color="00B8828C" mode="NFM" step="25000">Amateur Radio (9cm Band, Wideband Simplex)</RangeEntry>
+  <RangeEntry minFrequency="3398000000" maxFrequency="3398400000" color="00B8828C" mode="USB" step="100">Amateur Radio (9cm Band, CW/Voice)</RangeEntry>
+  <RangeEntry minFrequency="3398400000" maxFrequency="3398600000" color="00B8828C" mode="CW" step="100">Amateur Radio (9cm Band, Beacons)</RangeEntry>
+  <RangeEntry minFrequency="3398600000" maxFrequency="3400000000" color="00B8828C" mode="RAW" step="100">Amateur Radio (9cm Band, All Modes)</RangeEntry>
   <RangeEntry minFrequency="3400000000" maxFrequency="3500000000" color="80000066" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / Mobile (IMT/5G)</RangeEntry>
-  <RangeEntry minFrequency="3500000000" maxFrequency="3600000000" color="80000066" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / Mobile (IMT/5G) / 5G CBRS</RangeEntry>
+  <RangeEntry minFrequency="3500000000" maxFrequency="3600000000" color="80000066" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / Mobile (IMT/5G)</RangeEntry>
   <RangeEntry minFrequency="3600000000" maxFrequency="3700000000" color="80000066" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / Mobile (IMT/5G)</RangeEntry>
   <RangeEntry minFrequency="3700000000" maxFrequency="3705000000" color="80000066" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / C-Band Downlink</RangeEntry>
   <RangeEntry minFrequency="3705000000" maxFrequency="3980000000" color="00919104" mode="NFM" step="100">Fixed-Satellite (space-to-Earth) / Fixed Service</RangeEntry>
